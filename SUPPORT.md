@@ -1,6 +1,10 @@
 # 遇到问题时
 
-**v0.17.6 · 中文离线常规版**
+**v0.17.6 RC1 · 中文离线常规版**
+
+**找不到 Setup.exe**，请检查下载的文件名是否为 `GeoVoxis-0.17.6-Windows-x64.zip`。通过 Code 或 Source code 下载的压缩包不含安装器。请从[这里直接下载安装包](https://github.com/ambrosecx/GeoVoxis-Releases/releases/download/v0.17.6-rc1/GeoVoxis-0.17.6-Windows-x64.zip)。
+
+**演示无法播放**，请尝试[下载 MP4](https://raw.githubusercontent.com/ambrosecx/GeoVoxis-Releases/v0.17.6-rc1/media/demo.mp4) 或查看[图文练习](https://github.com/ambrosecx/GeoVoxis-Releases#practice)。
 
 **安装前**，请确认下载了 Windows x64 安装套件，按[下载说明](DOWNLOAD.md)校验后完整解压。如系统提示缺少运行库，请检查[系统要求](RELEASE-NOTES.md)。系统拦截或文件校验失败时请停止安装。
 
@@ -17,8 +21,8 @@
 
 ## 反馈与私密请求
 
-开发者署名 **Ambrosex**。请在官方 GitHub 展示仓库首页核对反馈入口是否已开放。一般隐私请求与安全漏洞分别受理。若未公布对应入口，可沿用与开发者已有的私密渠道。请勿公开联系方式或自行发送仓库邀请。
+开发者署名 **Ambrosex**。一般隐私请求与安全漏洞分别受理。若未公布对应入口，可沿用与开发者已有的私密渠道。请勿公开联系方式或自行发送仓库邀请。
 
-如 GitHub Issues 已开放，普通使用问题可用文字说明版本、操作步骤、预期结果和实际现象。请用模拟数据重现。请勿公开真实工程、精确位置、个人信息、密钥、完整文件路径或日志。
+普通使用问题请通过 [GitHub Issues](https://github.com/ambrosecx/GeoVoxis-Releases/issues) 反馈。请用文字说明版本、操作步骤、预期结果和实际现象。请用模拟数据重现。请勿公开真实工程、精确位置、个人信息、密钥、完整文件路径或日志。
 
 涉及个人资料的请求请看[隐私说明](PRIVACY.md)。漏洞或资料误传请看[安全说明](SECURITY.md)，不要在公开区提交细节。

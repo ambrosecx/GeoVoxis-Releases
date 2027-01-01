@@ -1,8 +1,10 @@
-# 问舆 GeoVoxis v0.17.6
+# 问舆 GeoVoxis v0.17.6 RC1
 
 **中国内地 · Windows 11 x64 · 中文离线常规版**
 
-**构建批次 RC1**　开发者署名 Ambrosex。问舆自有程序闭源。正式发布后，免费使用范围仅限中国内地的个人非商业用途和学校教学。请先阅读[许可协议](EULA.md)和[安装说明](DOWNLOAD.md)。
+**公开预发布**　开发者署名 Ambrosex。问舆自有程序闭源。免费使用范围仅限中国内地的个人非商业用途和学校教学。请先阅读[许可协议](EULA.md)和[安装说明](DOWNLOAD.md)。
+
+[下载安装包与校验](DOWNLOAD.md)　·　[观看 67 秒演示](https://ambrosecx.github.io/GeoVoxis-Releases/)　·　[查看本次发布](https://github.com/ambrosecx/GeoVoxis-Releases/releases/tag/v0.17.6-rc1)
 
 ## 系统要求
 
@@ -14,9 +16,9 @@
 | 快捷方式 | 系统的 Windows Script Host 快捷方式组件需可用 |
 | 卸载组件 | 系统自带的 Windows PowerShell 需可用 |
 
-缺少运行时或版本过低时，请从微软官网获取 [WebView2 Evergreen](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) 或 [Visual C++ v14 运行库](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) 的 x64 版本。请勿从第三方站点单独下载 DLL。若设备由学校或单位管理，请联系管理员。
+缺少运行时或版本过低时，请从微软官网获取 [WebView2 Evergreen](https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/) 或 [Visual C++ v14 运行库](https://learn.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist?view=msvc-170) 的 x64 版本。请勿从第三方站点单独下载 DLL。若设备由学校或单位管理，请联系管理员。
 
-安装程序和问舆自有程序均未作数字签名。安装前请备份工程及原始资料，保留解压目录中的指南、练习与 GEOS 材料。安装检查通过无法保证所有设备配置均兼容。
+安装程序和问舆自有程序均未作数字签名。安装前请备份工程及原始资料，保留解压目录中的指南、练习与 GEOS 材料。本版已在独立测试窗口核对距离练习、导出与工程重开。Windows 11 完整桌面窗口、安装、修复、升级、回退与卸载仍待实机验证。
 
 ## 本版功能
 
