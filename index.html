@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="67 秒看问舆如何用中文提问，对比 500 米与 800 米范围内的学校，并从结果回查原始记录。">
+<title>公园入口附近有哪些学校？ · 问舆 GeoVoxis 演示</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f4f7f5;--sheet:#fff;--ink:#102e2f;--muted:#4d6866;--line:#d5e1dc;--teal:#006958;--tint:#e3f4ec;--green:#c9f179}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#092021;--sheet:#102d2e;--ink:#f1f8f4;--muted:#b0c7c2;--line:#2b4a49;--teal:#98edd0;--tint:#1a4740}}
+a{color:var(--teal);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,video:focus-visible,summary:focus-visible{outline:3px solid #de8c24;outline-offset:3px}
+main,.nav{width:min(1200px,92vw);margin:auto}
+header{border-bottom:1px solid var(--line)}
+.nav,.brand,.meta,.controls,.links,.chapter{display:flex;align-items:center}
+.nav{min-height:62px;justify-content:space-between}
+.brand{gap:10px;font-size:21px;letter-spacing:-.6px;font-weight:750;text-decoration:none;color:var(--ink)}
+.nav>a:last-child{font-size:14px}
+h1{font-size:clamp(24px,2.5vw,36px);letter-spacing:-.03em;line-height:1.35;margin:20px 0 6px}
+.meta,.links{color:var(--muted);font-size:14px;gap:8px 18px;flex-wrap:wrap}
+.meta{margin:0 0 16px}
+.player{display:grid;grid-template-columns:minmax(0,1fr) 284px;border-radius:16px;border:1px solid var(--line);background:var(--sheet);overflow:hidden}
+.stage{position:relative;background:#001a1a;display:grid;align-items:center;isolation:isolate}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:72vh;object-fit:contain}
+[hidden]{display:none!important}
+#play{position:absolute;left:50%;top:25%;transform:translate(-50%,-50%);padding:0;border:2px solid #efffee;background:#062d2ce8;border-radius:50%;width:clamp(52px,6vw,76px);aspect-ratio:1;cursor:pointer;box-shadow:0 5px 25px #001c1c66}
+#play:after{content:"";display:block;border-block:12px solid transparent;border-left:19px solid var(--green);width:0;margin:auto;transform:translateX(2px)}
+#play:hover{background:#006957}
+aside{padding:22px 16px}
+h2{font-size:17px;margin:0 8px 12px}
+.chapter{appearance:none;border:none;width:100%;font:inherit;text-align:left;gap:14px;padding:13px 12px;color:var(--ink);border-radius:8px;cursor:pointer;background:none}
+.chapter time{font-size:14px;letter-spacing:.025em;color:var(--muted);font-variant-numeric:tabular-nums}
+.chapter:hover,.chapter[aria-current=true]{background:var(--tint);color:var(--teal)}
+.chapter[aria-current=true]{font-weight:700}
+aside p{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding:14px 8px 0;margin:14px 0 0}
+.controls{justify-content:space-between;gap:15px;flex-wrap:wrap;margin-top:16px}
+.primary{display:inline-block;background:#006655;color:white;font-weight:600;padding:10px 18px;border-radius:9px;text-decoration:none}
+.primary:hover{background:#00493e}
+#status{padding:10px 0;color:var(--muted)}
+details{margin:26px 0 50px;padding-top:18px;border-top:1px solid var(--line);max-width:80ch}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted)}
+@media(max-width:970px){.player{grid-template-columns:1fr}aside{padding:14px}.chapter{padding:10px 12px}h2{margin-bottom:4px}aside p{margin-top:6px;padding-top:10px}h1{margin-top:24px}}
+@media(max-width:560px){.nav{min-height:58px}.brand{font-size:17px;gap:7px}.brand svg{width:28px}.nav>a:last-child{font-size:13px}.meta{gap:3px 12px;margin-bottom:15px}.controls{margin-top:16px}.links{width:100%;justify-content:space-between;font-size:14px;gap:10px}.primary{width:100%;text-align:center}.player{border-radius:12px}h1{font-size:23px}.chapter{font-size:15px}aside{padding:12px}}
+</style>
+</head>
+<body>
+<header><nav class="nav" aria-label="项目导航">
+<a class="brand" href="https://github.com/ambrosecx/GeoVoxis-Releases"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#c9f179"/><path d="M6 14 18 8l12 6-12 6zM6 19l12 6 12-6M6 24l12 6 12-6" stroke="#093d35" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>问舆 GeoVoxis</a>
+<a href="https://github.com/ambrosecx/GeoVoxis-Releases#readme">返回 GitHub 主页 ↗</a></nav></header>
+<main>
+<h1>从 500 米到 800 米，哪所学校新进入范围？</h1>
+<p class="meta"><span>操作演示 · 67 秒</span><span>中文解说 · 画面内含字幕</span><span>模拟数据</span></p>
+<section class="player" aria-label="公园入口距离对比演示">
+<div class="stage">
+<video id="video" controls playsinline preload="metadata" poster="cover.png" aria-label="问舆距离对比实操">
+<source src="demo.mp4" type="video/mp4">
+<track kind="captions" src="demo.zh-CN.vtt" srclang="zh-CN" label="简体中文">
+浏览器无法播放视频。请下载 MP4 或阅读下方图文步骤。
+</video>
+<button type="button" id="play" aria-label="播放演示" hidden></button>
+</div>
+<aside>
+<h2>跳到演示片段</h2>
+<button class="chapter" data-at="0" aria-current="true"><time>00:00</time>看懂问题</button>
+<button class="chapter" data-at="13.5"><time>00:14</time>用中文提问</button>
+<button class="chapter" data-at="27.4"><time>00:27</time>核对图层和距离</button>
+<button class="chapter" data-at="35.05"><time>00:35</time>扩大到 800 米</button>
+<button class="chapter" data-at="46.95"><time>00:47</time>回查原行与导出</button>
+<p>这里比较的是直线距离。道路、河流和围墙都会影响实际步行路线。</p>
+</aside>
+</section>
+<div id="status" role="status" hidden>视频暂时无法播放。请下载 MP4 或查看下方文字步骤。</div>
+<div class="controls">
+<div class="links"><a href="demo.mp4" download="GeoVoxis-demo.mp4">下载 MP4（22.7 MiB）</a><a href="demo.zh-CN.srt" download="GeoVoxis-demo.zh-CN.srt">中文字幕</a><a href="https://github.com/ambrosecx/GeoVoxis-Releases#practice">图文练习</a></div>
+<a class="primary" href="https://github.com/ambrosecx/GeoVoxis-Releases/releases/tag/v0.17.6-rc1">查看 Windows 11 预发布版 ↗</a>
+</div>
+<details><summary>文字步骤与结果</summary>
+<p>从「工程」打开「练习」目录里的「10-学校与公园入口.geovoxis」。选中三所模拟学校，在「Chat 咨询」中提问“只算选中学校到最近公园入口的直线距离，先看500米”。</p>
+<p>到「Work 作业」核对条件并计算。500 米范围内只有西岸小学。编辑条件，把距离扩大到 800 米后，东岸中学也进入范围。点开它的原始记录，能看到第 2 行，距离为 650 米。湖畔小学在 900 米处，仍在范围外。</p>
+<p>返回结果，选择「导出距离明细」保存 CSV。普通另存工程不会同时保留这次临时作业的距离明细。</p></details>
+</main>
+<script>
+const video=document.querySelector('#video'), play=document.querySelector('#play'), statusBox=document.querySelector('#status'), chapters=[...document.querySelectorAll('.chapter')];
+play.hidden=false;
+async function start(at){
+  try {
+    if(typeof at==='number')video.currentTime=at;
+    await video.play();
+  }catch(err){if(err.name!=='AbortError')statusBox.hidden=false}
+}
+play.onclick=()=>start();
+video.onplay=()=>{play.hidden=true;statusBox.hidden=true};
+video.onended=()=>play.hidden=false;
+const fail=()=>{play.hidden=true;statusBox.hidden=false};
+video.onerror=fail;
+document.querySelector('source').addEventListener('error',fail);
+if(video.error)fail();
+chapters.forEach(b=>b.onclick=()=>{start(+b.dataset.at);if(video.getBoundingClientRect().top<0)video.scrollIntoView({block:'center'})});
+video.ontimeupdate=()=>{
+ let active=chapters.filter(b=>+b.dataset.at<=video.currentTime+.02).pop();
+ chapters.forEach(b=>b.setAttribute('aria-current',String(b===active)));
+};
+</script>
+</body>
+</html>
+
